@@ -32,11 +32,11 @@ Use " git [command] --help" for more information about a command.
 
 There are basically four kinds of subcommands:
 
-- Git commands make use of [go-git](https://github.com/go-git/go-git). Among these are **"clone"**, **"commit-push"**, **"detag-push"**, **"pull"**, **"push"**, **"tag-latest"**, **"tag-push"**.
+- Git commands make use of [go-git](https://github.com/go-git/go-git). Among these are **"clone"**, **"commit-push"**, **"detag-push"**, **"pull"**, **"push"**, **"tag-latest"**, **"tag-push"**. These subcommands are totally git independent.
 
 - Proxy related. **"proxy"** will set a local proxy, then the **go-git**-related subcommands can use it. **"ssh-proxy-fix"** will make the proxy in use for ssh proto. **"toggle-ssh-proxy"** enables/disables the "ssh proxy fix".
 
-- Full features from [lazygit v0.40.2](https://github.com/jesseduffield/lazygit) by subcommand **"lazygit"**.
+- Full features from [lazygit v0.40.2](https://github.com/jesseduffield/lazygit) by subcommand **"lazygit"**. Note that, lazygit depends on git.
 
 - Installation of git for windows by subcommand **"install"**.
 
