@@ -87,4 +87,5 @@ Use " [command] --help" for more information about a command.
 - [browser](https://github.com/moqsien/gvc/wiki/browser)
 - [check](https://github.com/moqsien/gvc/wiki/check)
 - [cloc](https://github.com/moqsien/gvc/wiki/cloc)
+- [config](https://github.com/moqsien/gvc/wiki/config)
 
