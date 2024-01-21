@@ -10,19 +10,23 @@ I was so tired of telling my chinese folks what-gvc-is in 2023. Most of the peop
 
    **A**: A cli tool. A supertool. A tool that helps you with your coding job.
 
-2. **Q**: How to use gvc?
+2. **Q**: Who will find gvc fantastic?
+
+   **A**: Someone who works with different versions of compilers/vms, someone who wants to keep the versions updated, someone frequently reinstalls OS, and someone who works on different machines.
+
+3. **Q**: How to use gvc?
 
    **A**: Just follow the "-h" or "--help" info.
 
-3. **Q**: Why doesn't it follow the "Keep It Simple Stupid" rule?
+4. **Q**: Why doesn't it follow the "Keep It Simple Stupid" rule?
 
    **A**: You do learns a lot. But, you know, gvc is not a tool integrated into a certain OS. What gvc is trying to do is to bring things handy for your coding environment. I promise it will make you feel much of the convinience when you could finish the job in just one application.
 
-4. **Q**: Where can I get gvc?
+5. **Q**: Where can I get gvc?
 
    **A**: Github only. See [release page](https://github.com/moqsien/gvc/releases). Windows/MacOS/Linux are supported.
 
-5. **Q**: Why not using docker to manage versions of compilers or vms?
+6. **Q**: Why not using docker to manage versions of compilers or vms?
 
    **A**: To keep it lightweight. Those who keep their versions using docker now can save much disk usage.
 
