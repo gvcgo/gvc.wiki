@@ -85,4 +85,5 @@ Use " [command] --help" for more information about a command.
 - [asciinema](https://github.com/moqsien/gvc/wiki/asciinema)
 - [brew](https://github.com/moqsien/gvc/wiki/brew)
 - [browser](https://github.com/moqsien/gvc/wiki/browser)
+- [check](https://github.com/moqsien/gvc/wiki/check)
 
