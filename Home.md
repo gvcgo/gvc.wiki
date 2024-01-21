@@ -91,7 +91,7 @@ Use " [command] --help" for more information about a command.
 - [cpp](https://github.com/moqsien/gvc/wiki/cpp)
 - [docker](https://github.com/moqsien/gvc/wiki/docker)
 - [flutter](https://github.com/moqsien/gvc/wiki/flutter)
-
+- [git](https://github.com/moqsien/gvc/wiki/git)
 
 
 
