@@ -4,7 +4,7 @@
 
 I was so tired of telling my chinese folks what-gvc-is in 2023. Most of the people were just so lazy to visit [gvc-home](https://github.com/moqsien/gvc) and go through the Readme. Neither should anyone expect them to give gvc a shot.
 
-**Now, here are the FAQs**:
+**Now, here are some FAQs**:
 
 1. **Q**: What's gvc?
 
