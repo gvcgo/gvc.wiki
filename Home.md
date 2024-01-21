@@ -1,6 +1,6 @@
 ## Welcome to the gvc wiki!
 
-**GVC** stands for **G**eek's **V**aluable **C**reation or **G**eek's **V**alueless **C**rap, whatever you appreciate.
+**GVC** stands for <font color=red size=5>G</font>eek's **V**aluable **C**reation or **G**eek's **V**alueless **C**rap, whatever you appreciate.
 
 I was so tired of telling my chinese folks what-gvc-is in 2023. Most of the people were just so lazy to visit [gvc-home](https://github.com/moqsien/gvc) and go through the Readme. Neither should anyone expect them to give gvc a shot.
 
