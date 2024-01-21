@@ -1,5 +1,7 @@
 This command will backup your browser-related files to remote repo after encrypted by zip.
 
+The related files would be bookmarks, password, extension-list.
+
 ```bash
 moqsien@moqsiendeiMac ~ % g b -h
 Manages data for different browsers.
