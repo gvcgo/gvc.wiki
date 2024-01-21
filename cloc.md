@@ -26,7 +26,7 @@ Flags:
   -t, --sort-tag string        Sort based on a certain column["name", "files", "blank", "comment", "code"]. (default "name")
 ```
 
-**Example**
+**Example**: count lines of GVC.
 
 ```bash
 moqsien@moqsiendeiMac gvc % g cl .
