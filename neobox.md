@@ -1,4 +1,4 @@
-This command adapoted all features from [NeoBox](https://github.com/moqsien/neobox).
+This command has adapoted all features from [NeoBox](https://github.com/moqsien/neobox).
 
 NeoBox is a Free VPN Client.
 
