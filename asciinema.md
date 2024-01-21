@@ -1,3 +1,5 @@
+See help info below.
+
 ```bash
 moqsien@moqsiendeiMac ~ % g a -h
 Asciinema related CLIs(terminal recorder).
@@ -21,3 +23,9 @@ Flags:
 
 Use " asciinema [command] --help" for more information about a command.
 ```
+
+Go to [asciinema.org](https://asciinema.org/) to learn more about asciinema.
+
+This command provides full ports from [asciinema](https://github.com/asciinema/asciinema), supporting Windows/MacOS/Linux.
+
+Subcommand "upload-conf" and "download-conf" will synchronize ascciinema config file to remote repository if you just have configured one.
