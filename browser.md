@@ -25,7 +25,7 @@ Use " browser [command] --help" for more information about a command.
 
 Use **"g b u your-browser-name"** to upload files for a certain browser.
 
-Go [config](https://github.com/moqsien/gvc/wiki/config) to see how to configure a remote repository.
+**Note**: Go [config](https://github.com/moqsien/gvc/wiki/config) to see how to configure a remote repository.
 
 ```bash
 moqsien@moqsiendeiMac ~ % g b u -h
