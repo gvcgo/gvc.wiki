@@ -23,7 +23,7 @@ I was so tired of telling my chinese folks what-gvc-is in 2023. Most of the peop
    **A**: Github only. See [release page](https://github.com/moqsien/gvc/releases). Windows/MacOS/Linux are supported.
 
 
-**CLI list from help info of gvc**:
+**Command list from help info of gvc**:
 
 ```bash
 moqsien@moqsiendeiMac ~ % g -h
