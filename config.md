@@ -36,7 +36,7 @@ UserName  : moqsien
 
 AuthToken : ghp_Bp6lxd...
 
-CryptoKey : ********
+CryptoKey : **************
 
 ProxyURI  : http://localhost:2023
 
