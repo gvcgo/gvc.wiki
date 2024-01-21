@@ -1,3 +1,4 @@
+This command will help you auto-install **Cygwin**, **Msys2**, **vcpkg**.
 
 ```bash
 moqsien@moqsiendeiMac gvc % g cp -h
