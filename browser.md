@@ -1,4 +1,4 @@
-This command will backup your browser-related files to remote repo after encrypted by zip.
+This command will backup your browser-related files to remote repo after **encrypted** by zip.
 
 The related files would be bookmark-list, password-list, extension-list.
 
