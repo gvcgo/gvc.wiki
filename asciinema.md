@@ -32,6 +32,8 @@ This command provides full ports on [asciinema](https://github.com/asciinema/asc
 
 Subcommand "upload-conf" and "download-conf" will synchronize ascciinema account file to remote repository if you just have configured one.
 
+**Note**: Go [config](https://github.com/moqsien/gvc/wiki/config) to see how to configure a remote repository.
+
 **Example**
 
 [![asciicast](https://asciinema.org/a/566887.svg)](https://asciinema.org/a/566887)
