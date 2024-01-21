@@ -1,3 +1,5 @@
+Asciinema is for recording, replaying and publishing terminal sessions.
+
 See help info below.
 
 ```bash
