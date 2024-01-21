@@ -1,5 +1,7 @@
 This command helps you with julia version management.
 
+See [julia homepage](https://julialang.org/).
+
 ```bash
 moqsien@moqsiendeiMac ~ % g J -h
 Julia related CLIs.
