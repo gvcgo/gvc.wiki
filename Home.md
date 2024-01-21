@@ -90,6 +90,8 @@ Use " [command] --help" for more information about a command.
 - [config](https://github.com/moqsien/gvc/wiki/config)
 - [cpp](https://github.com/moqsien/gvc/wiki/cpp)
 - [docker](https://github.com/moqsien/gvc/wiki/docker)
+- [java](https://github.com/moqsien/gvc/wiki/flutter)
+
 
 
 
