@@ -18,4 +18,6 @@ Flags:
 Use " brew [command] --help" for more information about a command.
 ```
 
-As you see, this command will accelerate the installation of homebrew in China.
+As you see, this command will accelerate the installation of **homebrew** in China.
+
+If you live outside China, then you do not need it.
