@@ -19,3 +19,18 @@ Flags:
 
 Use " pic-repo [command] --help" for more information about a command.
 ```
+
+```bash
+moqsien@moqsiendeiMac ~ % g P u -h
+Example: u <path_to_picture...>
+
+Usage:
+   pic-repo upload [flags]
+
+Aliases:
+  upload, u
+
+Flags:
+  -h, --help   help for upload
+```
+
