@@ -12,7 +12,7 @@ I was so tired of telling my chinese folks what-gvc-is in 2023. Most of the peop
 
 2. **Q**: Who will find gvc fantastic?
 
-   **A**: Someone who works with different versions of compilers/vms, someone who wants to keep the versions updated, someone frequently reinstalls OS, and someone who works on different machines.
+   **A**: Someone who works with different versions of compilers/vms, someone who wants to keep the versions updated, someone frequently reinstalls the OS, and someone who works on different machines.
 
 3. **Q**: How to use gvc?
 
