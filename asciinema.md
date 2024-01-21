@@ -31,3 +31,7 @@ Go to [asciinema.org](https://asciinema.org/) to learn more about asciinema.
 This command provides full ports from [asciinema](https://github.com/asciinema/asciinema), supporting Windows/MacOS/Linux.
 
 Subcommand "upload-conf" and "download-conf" will synchronize ascciinema config file to remote repository if you just have configured one.
+
+**Example**
+
+[![asciicast](https://asciinema.org/a/566887.svg)](https://asciinema.org/a/566887)
