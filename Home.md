@@ -4,7 +4,7 @@
 
 I was so tired of telling my chinese folks what-gvc-is in 2023. Most of the people were just so lazy to visit [gvc-home](https://github.com/moqsien/gvc) and go through the Readme. Neither should anyone expect them to give it a shot.
 
-Now, here are the FAQs:
+**Now, here are the FAQs**:
 
 1. **Q**: What's gvc?
 
@@ -21,3 +21,53 @@ Now, here are the FAQs:
 4. **Q**: Where can I get gvc?
 
    **A**: Github only. See [release page](https://github.com/moqsien/gvc/releases). Windows/MacOS/Linux are supported.
+
+
+**CLI list from help info of gvc**:
+
+```bash
+moqsien@moqsiendeiMac ~ % g -h
+g <Command> <SubCommand> --flags args...
+
+Usage:
+   [command]
+
+Command list:
+  asciinema     Asciinema related CLIs(terminal recorder).
+  brew          Homebrew accelerations in China.
+  browser       Manages data for different browsers.
+  check         Checks and downloads the latest version of GVC.
+  cloc          Counts lines of code.
+  config        Configurations.
+  cpp           Cpp related CLIs.
+  docker        Docker related CLIs.
+  flutter       Flutter related CLIs.
+  git           Git related CLIs(especially with a proxy).
+  github        Github related CLIs.
+  go            Golang related CLIs.
+  gpt           Starts the ChatGPT/Spark bot.
+  gsudo-install Installs gsudo for windows.
+  java          Java related CLIs.
+  julia         Julia related CLIs.
+  neobox        NeoBox related CLIs.
+  nodejs        NodeJS related CLIs.
+  nvim          Installs neovim.
+  pic-repo      Uses github/gitee as picture repositary, especially for markdown.
+  python        Python related CLIs.
+  rust          Rust related CLIs.
+  typst         typst related CLIs.
+  uninstall     Uninstall gvc and Remove all the Apps installed by GVC.
+  version       Shows installation info about GVC.
+  vlang         Vlang related CLIs.
+  vscode        Installs vscode, extensions, etc.
+  zig           Zig related CLIs.
+
+Additional Commands:
+  completion    Generate the autocompletion script for the specified shell
+  help          Help about any command
+
+Flags:
+  -h, --help   help for this command
+
+Use " [command] --help" for more information about a command.
+```
