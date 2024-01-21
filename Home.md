@@ -23,6 +23,7 @@ I was so tired of telling my chinese folks what-gvc-is in 2023. Most of the peop
    **A**: Github only. See [release page](https://github.com/moqsien/gvc/releases). Windows/MacOS/Linux are supported.
 
 5. **Q**: Why not using docker to manage versions of compilers or vms?
+
    **A**: To keep it lightweight. Those who keep their versions using docker now can save much disk usage.
 
 
