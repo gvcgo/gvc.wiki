@@ -46,7 +46,7 @@ ProxyURI  : http://localhost:2023
 **Note**:
 
 - Repo type can be github or gitee.
-- Username is you github/gitee username.
+- Username is your github/gitee username.
 - Auth token is the api auth token of github/gitee. You can google for how to get it.
 - Crypto key if for encryption your private info.
 
