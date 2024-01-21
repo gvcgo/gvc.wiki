@@ -27,3 +27,4 @@ Use " github [command] --help" for more information about a command.
 
 - Subcommands **"download-dotssh"** and **"upload-dotssh"** will help you to synchronize your .ssh files to remote repository after encrypted by zip. Then you can use the same .ssh files on any other machine.
 
+**Note**: Go [config](https://github.com/moqsien/gvc/wiki/config) to see how to configure a remote repository.
