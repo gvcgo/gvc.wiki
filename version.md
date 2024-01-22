@@ -38,3 +38,4 @@ moqsien@moqsiendeiMac ~ % g v
 - **RemoteConf**: Shows the path of the remote repo conf file.
 - **AppsDir**: Shows where your applications can be found.
 
+**AppsDir** can be configed during the installation fo gvc. If you do not actually specify one, then it will be "~/.gvc/" by default.
