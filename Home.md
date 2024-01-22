@@ -30,6 +30,10 @@ I was so tired of telling my chinese folks what-gvc-is in 2023. Most of the peop
 
    **A**: To keep it lightweight. Those who keep their versions using docker now can save much disk usage.
 
+7. **Q**: Where does gvc put all the applications?
+
+   **A**: See [version](https://github.com/moqsien/gvc/wiki/version).
+
 
 **Command list from help info of gvc**:
 
