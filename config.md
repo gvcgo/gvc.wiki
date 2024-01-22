@@ -50,4 +50,12 @@ ProxyURI  : http://localhost:2023
 - Auth token is the api auth token of github/gitee. You can google for how to get it.
 - Crypto key if for encryption your private info.
 
+**How to get your private access token for github: **
 
+![settings](https://github.com/moqsien/img_repo/raw/main/developer_settings.png)
+
+![personal](https://github.com/moqsien/img_repo/raw/main/personal_access_tokens.png)
+
+**How to get your private access token for gitee: **
+
+![gitee](https://github.com/moqsien/img_repo/raw/main/gitee_private_token.png)
