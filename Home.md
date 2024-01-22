@@ -22,9 +22,9 @@ I was so tired of telling my chinese folks what-gvc-is in 2023. Most of the peop
 
    **A**: You do learns a lot. But, you know, gvc is not a tool integrated into a certain OS. What gvc is trying to do is to bring things handy for your coding environment. Sure it will make you feel much of the convinience when you could finish the job in just one application.
 
-5. **Q**: Where can I get gvc?
+5. **Q**: Where can I get gvc and how to install?
 
-   **A**: Github only. See [release page](https://github.com/moqsien/gvc/releases). Windows/MacOS/Linux are supported.
+   **A**: Github only. See [release page](https://github.com/moqsien/gvc/releases). Windows/MacOS/Linux are supported. For **installation**, run the binary file without any args.
 
 6. **Q**: Why not using docker to manage versions of compilers or vms?
 
