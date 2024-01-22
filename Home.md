@@ -20,7 +20,7 @@ I was so tired of telling my chinese folks what-gvc-is in 2023. Most of the peop
 
 4. **Q**: Why doesn't it follow the "Keep It Simple Stupid" rule?
 
-   **A**: You do learns a lot. But, you know, gvc is not a tool integrated into a certain OS. What gvc is trying to do is to bring things handy for your coding environment. I promise it will make you feel much of the convinience when you could finish the job in just one application.
+   **A**: You do learns a lot. But, you know, gvc is not a tool integrated into a certain OS. What gvc is trying to do is to bring things handy for your coding environment. Sure it will make you feel much of the convinience when you could finish the job in just one application.
 
 5. **Q**: Where can I get gvc?
 
