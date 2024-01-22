@@ -35,6 +35,7 @@ I was so tired of telling my chinese folks what-gvc-is in 2023. Most of the peop
    **A**: See [version](https://github.com/moqsien/gvc/wiki/version).
 
 8. **Q**: How can I get a private access token for github/gitee?
+
    **A**: See [config](https://github.com/moqsien/gvc/wiki/config).
 
 **Command list from help info of gvc**:
