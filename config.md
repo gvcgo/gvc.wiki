@@ -56,6 +56,6 @@ ProxyURI  : http://localhost:2023
 
 ![personal](https://github.com/moqsien/img_repo/raw/main/personal_access_tokens.png)
 
-**How to get your private access token for gitee: **
+**How to get your personal access token for gitee: **
 
 ![gitee](https://github.com/moqsien/img_repo/raw/main/gitee_private_token.png)
